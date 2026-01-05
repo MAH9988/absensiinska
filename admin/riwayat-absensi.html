@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Riwayat Absensi Guru</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<div class="login-container" style="max-width:800px">
+    <h1>📊 Riwayat Absensi Guru</h1>
+<!-- FILTER -->
+<div style="margin-bottom:16px;">
+    <select id="filterGuru" style="padding:10px;border-radius:10px;">
+        <option value="">Semua Guru</option>
+    </select>
+
+    <input type="date" id="filterTanggal"
+           style="padding:10px;border-radius:10px;margin-left:6px;">
+
+    <button id="btnFilter" style="margin-left:6px;">
+        🔍 Filter
+    </button>
+
+    <button id="btnReset" style="margin-left:6px;">
+        🔄 Reset
+    </button>
+</div>
+
+    <table width="100%" border="1" cellspacing="0" cellpadding="8">
+        <thead>
+            <tr>
+                <th>ID Guru</th>
+                <th>Nama</th>
+                <th>Mapel</th>
+                <th>Status</th>
+                <th>Waktu</th>
+            </tr>
+        </thead>
+        <tbody id="tabelAbsensiAdmin">
+            <!-- Data masuk di sini -->
+        </tbody>
+    </table>
+
+    <br>
+
+    <button id="exportExcel">📥 Export ke Excel</button>
+    <button onclick="window.location.href='admin-dashboard.html'" style="margin-left:8px">
+
+        ⬅ Kembali
+    </button>
+</div>
+
+<script src="../js/admin-riwayat.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard Admin</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<div class="login-container" style="max-width:600px">
+    <h1>📋 Data Guru</h1>
+
+    <input type="text" id="guruId" placeholder="ID Guru">
+    <input type="text" id="guruNama" placeholder="Nama Guru">
+    <input type="text" id="guruMapel" placeholder="Mata Pelajaran">
+
+    <button id="tambahGuru">➕ Tambah Guru</button>
+<br>
+
+
+    <hr style="margin:20px 0">
+
+    <table width="100%" border="1" cellpadding="6">
+        <button onclick="window.location.href='riwayat-absensi.html'">
+    📊 Lihat Riwayat Absensi
+</button>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Nama</th>
+                <th>Mapel</th>
+            </tr>
+        </thead>
+        <tbody id="tabelGuru"></tbody>
+    </table>
+</div>
+
+<script src="../js/admin.js"></script>
+</body>
+</html>
